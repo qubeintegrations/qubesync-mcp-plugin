@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "qubesync",
+  "version": "1.0.0",
+  "description": "Build QuickBooks Desktop integrations with QuBe Sync: look up every QuickBooks operation, build validated API requests, and write and check workflows.",
+  "author": { "name": "QuBe Sync", "url": "https://qubesync.com" },
+  "homepage": "https://docs.qubesync.com/mcp-server",
+  "repository": "https://github.com/qubeintegrations/qubesync-mcp-plugin",
+  "keywords": ["quickbooks", "quickbooks-desktop", "qbxml", "accounting", "integration"]
+}
